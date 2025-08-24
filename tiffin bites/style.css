@@ -1,0 +1,426 @@
+/* !home page starts here */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+*{
+    border: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+    scroll-behavior: smooth;
+}
+#home_page{
+    height: 100vh;
+    width: 100vw;
+    /* border: 2px solid black; */
+    background-image: url(./Assets/Tiffin-Background.png);
+    background: cover;
+}
+nav{
+    height: 15vh;
+    /* border: 2px solid red;   */
+    display: flex;  
+    background-color: rgba(0, 0, 0, 0.485);
+}
+#nav_one{
+flex-basis: 20%;
+align-items: center;
+justify-content: center;
+padding: 20px;
+color: white;
+}
+#logo{
+font-size: xx-large;
+text-shadow: 0.9px 0.9px 0.9px;
+padding: 0px 20px;
+}
+#nav_two>a{
+font-size: 20px;
+color: white;
+ text-decoration: none;
+ transition: all 0.5s ease 0s;
+ text-shadow: 0.9px 0.9px 0.9px;
+}
+#nav_two>a:hover{
+color: orange;
+}
+#nav_two{
+    flex-basis:65%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+#nav_three{
+    flex-basis: 15%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    position: relative;
+    text-shadow: 0.9px 0.9px 0.9px;
+    
+    
+}
+#price{
+    font-size: 20px;
+    position: relative;
+    left: 10px;
+}
+#cart_icon{
+    font-size: 25px;
+}
+#quantity{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    bottom: 20px;
+    font-size: 18px;
+    font-weight: normal; 
+}
+
+header{
+    height: 85vh;
+    /* border: 2px solid green; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    background-color: rgba(0, 0, 0, 0.319); 
+}
+#tagline{
+    /* display: flex;
+    align-items: center;
+    justify-content: center; */
+   color: white;
+   font-size: xx-large;
+   text-shadow: 0.9px 0.9px 0.9px;
+   text-align-last: center;
+   font-weight: 700;
+}
+#explore_button{
+color: white;
+background-color:orange;
+border-radius: 20px;
+height: 40px;
+width: 120px;
+font-weight: 700;
+}
+header>#explore_button{
+   background-color: black; 
+}
+#explore_button:hover{
+color: black;
+background-color: black;
+font-weight: 200px;
+} 
+/* !Home page ends here */
+
+
+/*! cart popup page start hear  */
+
+main{
+    height: 100vh;
+    width: 100vw;
+    display: none;
+    justify-content: center;
+    align-items: center;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+}
+
+#popup_container{
+    padding: 20px;
+    width: 400px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    background-color: white;
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+    border-radius: 5px;
+}
+
+#popup_container>h2{
+    font-size: 20px;
+    text-align: center;
+}
+#cart_detalis{
+    text-align: center;
+}
+
+#popup_container>button{
+    background-color: red;
+    color: white;
+    height: 30px;
+    width: 100%;
+    border: none;
+}
+
+
+/*! cart popup page endst hear  */
+
+/* !Menu page starts here */
+#menu_page{
+    /* border: 2px solid blue; */  
+}
+#menu_one{
+    /* border: 2px solid red; */
+    height: 15vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0px 20px;
+}
+#menu_one>h2{
+    font-weight: 700;
+    text-shadow: 0.9px 0.9px 0.9px;
+}
+#search_field{
+    padding: 10px;
+    border:2px solid rgba(128, 128, 128, 0.354);
+    border-radius: 10px;
+    height: 40px;
+    width: 200px;
+}
+#menu_two{
+    /* border: 2px solid green; */
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 40px;
+}
+.card_container{
+/* border: 2px solid hotpink; */
+height: 370px;
+width: 250px;
+display: flex;
+flex-direction: column;
+align-items: center;
+justify-content: center;
+margin: 20px 0px;
+transition: all 0.2s ease 0s;
+background-color: #efefefc5;
+border: none;
+/* gap: 10px; */
+
+/* box-shadow:0px 3px 8px ; */
+}
+.card_container:hover{
+    scale: 1.02;
+}
+
+.food_image{
+height: 170px;
+width: 80%;
+border-radius: 20px;
+}
+.food_title{
+font-size: 20px;
+ text-shadow: 0.9px 0.9px 0.9px;
+}
+.food_price{
+color: orange;
+font-size: 20px;
+}
+.food_quantity{
+font-size: 20px;
+}
+.quantity_btns{
+    color: white;
+    background-color: orange;
+    border-radius: 5px;
+    margin: 0px 20px;
+}
+/* !Menu page ends here */
+
+/* !About page starts here */
+#about_page{
+/* border: 5px solid green; */
+height: 100vh;
+width: 100vw;
+display: flex;
+flex-basis: 50%;
+
+}
+#about_one,#about_two{
+    flex-basis: 50%;
+}
+#about_one{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#about_img{
+    height: 650px;
+    width: 780px;
+    padding: 70px;
+    border-radius: 100px;
+}
+#about_two{
+    /* border: 2px solid blue; */
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: space-evenly;
+    padding: 25px;
+}
+#about_us{
+    width: 100%;
+    /* border: 2px solid black; */
+    font-size: xx-large;
+    color: #cf1111;
+}
+.about_paras{
+    width: 100%;
+}
+#testimonal{
+    /* border: 2px solid hotpink; */
+    border-left: 8px solid#cf1111 ;
+    background-color: rgba(128, 128, 128, 0.108);
+    padding: 20px;
+    border-radius: 20px;
+}
+#social_media_icons{
+    /* border: 3px solid hotpink; */
+    display: flex;
+    width: 100%;
+    align-items: center;
+    justify-content: space-evenly;
+}
+.icon{
+    height: 30px;
+    width: 30px;
+    border: 2px solid red;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50px;
+    background-color: #cf1111;
+    color: white;
+}
+
+ /* !About page ends here */ 
+
+ /* !Feedback page starts here */
+#feedback_page{
+    /* border: 2px solid red; */
+}
+#feedback_one{
+    height: 15vh;
+    /* border: 2px solid green; */
+    background-color: #cf1111;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+#feedback_one>h3{
+    display: block;
+    font-size: 30px;
+    margin:0;
+    font-weight: 600;
+    unicode-bidi: normal;
+}
+
+
+#feedback_two{
+/* border: 2px solid blueviolet; */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+}
+#feedback_two>h2{
+    /* border: 2px solid greenyellow; */
+    color: #cf1111;
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+
+}
+#feedback_two>form{
+    /* border: 3px solid yellow; */
+    display: flex;
+    align-items: center;
+    width: 100%;
+    justify-content: space-evenly;
+    /* font-size: xx-large; */
+    flex-direction: column;
+    height: 550px;
+    width: 550px;
+    border-radius: 5px;
+    padding: 0px 10px;
+    
+}
+.forms_fields{
+    display: flex;
+    /* align-items: center; */
+    justify-content: space-evenly;
+    flex-direction: column;
+    height: 200px;
+    padding: 0px 10px;
+    /* padding-left: 10px; */
+    /* border: 1px solid #161212; */
+    /* width: 200px; */
+}
+.forms_fields>label{
+    font-size: 18px;
+    font-weight: 550;
+    border-radius: 5px;
+    margin: 10px;
+}
+.forms_fields>input{
+    height: 40px;
+    width: 350px;
+    border: 1px solid rgba(0, 0, 0, 0.108);
+}
+.forms_fields>select{
+    height: 40px;
+    width: 350px;
+   border-radius: 5px;
+   padding-left: 10px;
+   border: 1px solid rgba(0, 0, 0, 0.108);
+}
+
+#textarea_field{
+    height: 80px;
+    width: 350px;
+    display: flex;
+    /* flex-direction: column;
+    align-items: center;
+    justify-content: center; */
+    gap: 30px;
+    color: #cf1111;
+   border: 1px solid rgba(0, 0, 0, 0.108);
+}
+textarea{
+    height: 100px;
+}
+#submit_feedback{
+    background-color: #cf1111;
+    color: white;
+    font-weight: 600px;
+    border: none;
+
+}
+#feedback_three{
+height: 15vh;
+background-color:rgba(2, 2, 48, 0.908);
+color: white;
+display: flex;
+align-items: center;
+justify-content: center;
+}
+#feedback_three>p{
+    font-size: 18px;
+    font-weight: 100;
+}
+/* !Feedback ends here */
+
+
